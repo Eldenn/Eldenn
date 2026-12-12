@@ -1,4 +1,4 @@
-![Matthieu Chane. Lead tech, software engineer, agentic AI, open source.](./github-readme-entete.png)
+![Matthieu Chane. Lead tech, software engineer, agentic AI, open source.](./github-readme-header.png)
 
 ### Software with taste.
 
