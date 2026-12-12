@@ -9,7 +9,7 @@ STATUS   // open to full-time roles and freelance work
 ROLES    // software engineer, agentic AI, lead tech
 NOW      // lead tech at Neat Protect, Bordeaux
 XP       // 7+ years shipping web and mobile apps
-STACK    // TypeScript, React, React Native, Node.js, PHP, Symfony
+STACK    // TypeScript, React, React Native, NestJS, AdonisJS, Node.js
 ```
 
 #### Now building
